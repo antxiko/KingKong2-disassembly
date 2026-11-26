@@ -261,7 +261,7 @@ Los parches reensamblan el juego entero, así que sus textos están en otras dir
 
 | Línea | Japonés | Inglés (Imanok) | Castellano (Imanok) |
 |---|---|---|---|
-
+|  |  |  |  |
 
 ### Conversación 0x22 · pantallas 0x25, 0x26
 
@@ -500,7 +500,7 @@ Los nueve textos que cargan las escenas de los tres finales (`p06:A8DF`-`p06:AAA
 | `p06:AF03` | `p06:AAAD` | おっと!これはびっくり!あかちゃんKONGだ! / やったねKONG!やったねLADY!おめでとう!! | OH!WHAT A SURPRISE!IT'S / BABY KONG!YOU MADE IT! / CONGRATULATIONS! | ¡OH!¡HAN TENIDO UN HIJO! / ¡LO HAN CONSEGUIDO! / ¡ENHORABUENA! |
 | `p06:AF39` | `p06:A711` | THE·END | THE END | FIN |
 
-En los dos parches el cuarto texto sale cortado: detrás de su 0xFF viene el resto, «BUT THE ADVENTURE HAS BEEN / WORTHY.THANKS MITCHEL.» en inglés y «KONG,PERO LA AVENTURA / HA MERECIDO LA PENA.» en castellano, y no lo lee nadie. La rutina que escribe (`p06:AADD`) se para en el 0xFF y los pasos de la escena son los del original, que solo cambian las direcciones de los textos. Visto en openMSX con los dos parches (`tools/lanza_final.sh`): el texto se queda en su primer renglón y a los pocos segundos sale el final, con el puntero del texto sin pasar del 0xFF. Es un byte, y lo arregla [el parche](EL-PARCHE.md) de aquí.
+En los dos parches el cuarto texto sale cortado: detrás de su 0xFF viene el resto, «BUT THE ADVENTURE HAS BEEN / WORTHY.THANKS MITCHEL.» en inglés y «KONG,PERO LA AVENTURA / HA MERECIDO LA PENA.» en castellano, y no lo lee nadie. La rutina que escribe (`p06:AADD`) se para en el 0xFF y los pasos de la escena son los del original, que solo cambian las direcciones de los textos. Visto en openMSX con los dos parches (`tools/lanza_final.sh`): el texto se queda en su primer renglón y a los pocos segundos sale el final, con el puntero del texto sin pasar del 0xFF. Es un byte, y lo arregla [el parche](EL-PARCHE.html) de aquí.
 
 ## Los enemigos
 

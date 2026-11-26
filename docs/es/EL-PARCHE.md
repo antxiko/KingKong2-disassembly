@@ -47,4 +47,4 @@ Un IPS no comprueba sobre qué se aplica. `tools/arreglo_final.py` mira antes qu
 
 - En openMSX, el final 0 en el cartucho japonés y en los dos parches, con el arreglo y sin él: sin él, el puntero del texto se queda en el 0xFF; con él, llega al final del tercer renglón.
 - En las conversaciones de los dos parches no hay otro texto cortado así: detrás de cada línea viene otra línea o una lista de punteros.
-- Todos los textos del juego, con la traducción de los parches, en [Los textos](LOS-TEXTOS.md).
+- Todos los textos del juego, con la traducción de los parches, en [Los textos](LOS-TEXTOS.html).

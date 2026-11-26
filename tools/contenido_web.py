@@ -83,146 +83,6 @@ PORTADA = {
     ),
 }
 
-HALLAZGOS = {
-    "es": [
-        ("Tres finales, y el mejor no es el que parece",
-         "<p>La partida cuenta los d&iacute;as, uno cada 2048 cuadros (unos 34 "
-         "segundos), y las veces que se ha continuado tras el GAME OVER "
-         "(<code>0xC16E</code>). Al rescatar a LADY KONG, "
-         "<code>p06:A837</code> elige: con <b>366 d&iacute;as o m&aacute;s</b>, "
-         "tarde (&laquo;AMY no pudo hacer nada: KING KONG acaba de "
-         "morir&raquo;); si no, con <b>51 continuaciones o m&aacute;s</b>, AMY "
-         "lo opera y revive; con <b>menos</b>, sale adem&aacute;s un "
-         "<b>beb&eacute; KONG</b>.</p><p>Los textos son los de la ROM "
-         "(<code>p06:AD44</code>-<code>AF40</code>); las condiciones salen del "
-         "c&oacute;digo y no las hemos jugado.</p>"),
-        ("El truco del nivel",
-         "<p>Con <b>TAB y una tecla F</b> apretadas al empezar la partida, se "
-         "empieza con m&aacute;s nivel: F1 da LEVEL 10, F2 20, F3 30, F4 40 y "
-         "F5 50 (<code>p01:67F3</code>).</p><p>Visto en openMSX: TAB+F1, "
-         "LEVEL 10; TAB+F4, 40; sin el truco, 00.</p>"),
-        ("Cada enemigo con su arma",
-         "<p>No todas las armas valen contra todos (<code>p09:BB14</code>). El "
-         "<b>hacha</b>, con 25 de fuerza, solo le hace da&ntilde;o a "
-         "<b>GRIZZLY</b>; el <b>arp&oacute;n</b>, solo a B F MAN y D F MAN. "
-         "WHITEFIRE y WHITEOGRE solo caen con la <b>espada de luz</b>; CLUBMAN, "
-         "con el ROD; BIGSPIDER, con el cuchillo; REDSPIDER, con el garrote o "
-         "la garra; TWINMIRES, solo si llevas el amuleto "
-         "&#12362;&#12414;&#12418;&#12426;. A THE NASTY, BADPRIEST y BIGFLOWER "
-         "no les hace nada el cuerpo a cuerpo.</p><p>Sale del c&oacute;digo; "
-         "no lo hemos jugado.</p>"),
-        ("El hacha no se vende: la suelta BOWLER",
-         "<p>Ninguna tienda la vende. BOWLER la suelta cada 16 muertes si no la "
-         "llevas (<code>p03:BBA9</code>), salvo en la pantalla 0x22, donde deja "
-         "a alguien que habla. Cada enemigo tiene su bot&iacute;n y su cuenta "
-         "(<code>0xDFC0</code>-<code>0xDFDB</code>): BATT deja carne cada 6, "
-         "CAVEMAN diez bolas de fuego cada 10&hellip; Y al matar a varios "
-         "WATCHMAN en la pantalla 0x6E se abre un pasadizo.</p><p>Sale del "
-         "c&oacute;digo; no lo hemos jugado.</p>"),
-        ("THE NOT se mueve al rev&eacute;s que t&uacute;",
-         "<p>THE NOT mira tus teclas y va justo al contrario "
-         "(<code>p02:91B4</code>): t&uacute; subes y &eacute;l baja. As&iacute; "
-         "hasta que le das; entonces, al azar. BOWLER, en cambio, va hacia donde "
-         "t&uacute; vas (<code>p02:8986</code>), y los gusanos se alejan de "
-         "hacia donde mira Mitchel.</p><p>Sale del c&oacute;digo; no lo hemos "
-         "jugado.</p>"),
-        ("Cinco jefes que no son sprites",
-         "<p>BIGFLOWER, TWINMIRES, THE NASTY, BADPRIEST y REVOLVER son dibujos "
-         "que <code>p00:4BD0</code> sube a la p&aacute;gina 1 de la VRAM al "
-         "entrar en su pantalla, y que el VDP copia con LMMM cada vez que se "
-         "mueven o abren la boca.</p><p>Cotejado contra los volcados de "
-         "openMSX: 0 bytes distintos en las siete pantallas.</p>"),
-        ("Lo que esconde la isla",
-         "<p><b>15 pasadizos</b> (casillas <code>0xC0</code>-<code>0xC3</code>, "
-         "<code>p06:BE16</code>) llevan a otra pantalla, varios tapados por "
-         "rocas que solo quita el conjuro &#12390;&#12416;&#12373;. <b>37 cosas "
-         "de decorado</b> se quitan, cada una con su suceso "
-         "(<code>p09:B3FD</code>); al quitar la de la pantalla 0x0B aparece la "
-         "<b>espada de luz</b> (<code>p15:BD80</code>). Con la <b>llave de "
-         "madera</b>, en la pantalla 0x0D se pasa a la 0x70 (<code>p01:7F87</code>).</p><p>Todo "
-         "est&aacute; marcado en el mapa, desde las tablas.</p>"),
-        ("El duri&aacute;n y la que sigue a Mitchel",
-         "<p>Usar el duri&aacute;n en su sitio (<code>p01:7D33</code>) lleva a "
-         "la pantalla 0x5F, y desde ah&iacute; una figura sigue a Mitchel "
-         "repitiendo sus pasos con 22 de retraso (<code>p02:829A</code>). "
-         "Mientras la llevas, la radio cambia de mensaje: &laquo;Buen trabajo, "
-         "MITCHEL. Vamos para all&aacute;&raquo;.</p><p>Sale del c&oacute;digo; "
-         "no lo hemos jugado.</p>"),
-        ("Los muertos no vuelven",
-         "<p>Un enemigo muerto no reaparece mientras sigas en las 3 &times; 3 "
-         "pantallas de alrededor (<code>p00:590B</code>), y un jefe muerto no "
-         "vuelve nunca (<code>0xDE00</code>).</p><p>Sale del c&oacute;digo; no "
-         "lo hemos jugado.</p>"),
-    ],
-    "en": [
-        ("Three endings, and the best one is not the obvious one",
-         "<p>The game counts the days, one every 2048 frames (about 34 "
-         "seconds), and the times you have continued after GAME OVER "
-         "(<code>0xC16E</code>). On rescuing LADY KONG, <code>p06:A837</code> "
-         "chooses: with <b>366 days or more</b>, too late (&laquo;AMY could do "
-         "nothing: KING KONG has just died&raquo;); otherwise, with <b>51 "
-         "continues or more</b>, AMY operates and he comes back to life; with "
-         "<b>fewer</b>, a <b>baby KONG</b> turns up as well.</p><p>The texts "
-         "are the ROM's (<code>p06:AD44</code>-<code>AF40</code>); the "
-         "conditions come from the code and have not been played.</p>"),
-        ("The level trick",
-         "<p>With <b>TAB and an F key</b> held down when the game starts, you "
-         "start with a higher level: F1 gives LEVEL 10, F2 20, F3 30, F4 40 and "
-         "F5 50 (<code>p01:67F3</code>).</p><p>Seen in openMSX: TAB+F1, LEVEL "
-         "10; TAB+F4, 40; without the trick, 00.</p>"),
-        ("Every enemy has its weapon",
-         "<p>Not every weapon works against everyone (<code>p09:BB14</code>). "
-         "The <b>axe</b>, with a strength of 25, only hurts <b>GRIZZLY</b>; the "
-         "<b>harpoon</b>, only B F MAN and D F MAN. WHITEFIRE and WHITEOGRE "
-         "only fall to the <b>sword of light</b>; CLUBMAN, to the ROD; "
-         "BIGSPIDER, to the knife; REDSPIDER, to the club or the claw; "
-         "TWINMIRES, only if you carry the &#12362;&#12414;&#12418;&#12426; "
-         "charm. THE NASTY, BADPRIEST and BIGFLOWER take nothing from close "
-         "combat.</p><p>It comes from the code; we have not played it.</p>"),
-        ("The axe is not sold: BOWLER drops it",
-         "<p>No shop sells it. BOWLER drops it every 16 kills if you do not "
-         "carry it (<code>p03:BBA9</code>), except on screen 0x22, where it "
-         "leaves someone who talks. Every enemy has its loot and its count "
-         "(<code>0xDFC0</code>-<code>0xDFDB</code>): BATT leaves meat every 6, "
-         "CAVEMAN ten fireballs every 10&hellip; And killing a few WATCHMEN on "
-         "screen 0x6E opens a passage.</p><p>It comes from the code; we have "
-         "not played it.</p>"),
-        ("THE NOT moves the opposite way to you",
-         "<p>THE NOT reads your keys and goes the other way "
-         "(<code>p02:91B4</code>): you go up, it goes down. Until you hit it; "
-         "then, at random. BOWLER, instead, goes where you go "
-         "(<code>p02:8986</code>), and the worms move away from where Mitchel "
-         "is facing.</p><p>It comes from the code; we have not played "
-         "it.</p>"),
-        ("Five bosses that are not sprites",
-         "<p>BIGFLOWER, TWINMIRES, THE NASTY, BADPRIEST and REVOLVER are "
-         "drawings that <code>p00:4BD0</code> uploads to page 1 of the VRAM "
-         "when entering their screen, and that the VDP copies with LMMM every "
-         "time they move or open their mouth.</p><p>Checked against the "
-         "openMSX dumps: 0 bytes different in the seven screens.</p>"),
-        ("What the island hides",
-         "<p><b>15 passages</b> (tiles <code>0xC0</code>-<code>0xC3</code>, "
-         "<code>p06:BE16</code>) lead to another screen, several covered by "
-         "rocks that only the &#12390;&#12416;&#12373; spell removes. <b>37 "
-         "pieces of scenery</b> can be removed, each one by its event "
-         "(<code>p09:B3FD</code>); removing the one on screen 0x0B makes the "
-         "<b>sword of light</b> appear (<code>p15:BD80</code>). With the "
-         "<b>wooden key</b>, screen 0x0D leads through to 0x70 (<code>p01:7F87</code>).</p><p>It "
-         "is all marked on the map, from the tables.</p>"),
-        ("The durian and the one who follows Mitchel",
-         "<p>Using the durian in its place (<code>p01:7D33</code>) takes you "
-         "to screen 0x5F, and from there a figure follows Mitchel repeating "
-         "his steps 22 behind (<code>p02:829A</code>). While it is with you, "
-         "the radio changes its message: &laquo;Good work, MITCHEL. We are on "
-         "our way&raquo;.</p><p>It comes from the code; we have not played "
-         "it.</p>"),
-        ("The dead do not come back",
-         "<p>A dead enemy does not reappear while you stay within the 3 "
-         "&times; 3 screens around (<code>p00:590B</code>), and a dead boss "
-         "never comes back (<code>0xDE00</code>).</p><p>It comes from the "
-         "code; we have not played it.</p>"),
-    ],
-}
 
 # La cabecera: el rotulo del titulo, dibujado desde la ROM (tools/titulo.py)
 LOGOTIPO = "rotulo.png"
@@ -271,3 +131,51 @@ GALERIA = [
      "El logotipo de Konami que se destapa al encender.",
      "The Konami logo that is uncovered at power-on."),
 ]
+ESTILO = '\n:root{--tinta:#cfd0d4;--suave:#83868f;--fondo:#000;--panel:#0c0e13;--linea:#23262e;\n  --rojo:#ff897d;--cyan:#65dbef;--verde:#3eb849;--oro:#ded087}\n@media (prefers-color-scheme:light){:root{--tinta:#191a1e;--suave:#5a5d66;--fondo:#e9e7e1;\n  --panel:#f7f6f2;--linea:#d0cdc5;--rojo:#b23f34;--cyan:#1c6b7c;--verde:#2b7734;--oro:#8a7420}}\n:root[data-theme="dark"]{--tinta:#cfd0d4;--suave:#83868f;--fondo:#000;--panel:#0c0e13;\n  --linea:#23262e;--rojo:#ff897d;--cyan:#65dbef;--verde:#3eb849;--oro:#ded087}\n:root[data-theme="light"]{--tinta:#191a1e;--suave:#5a5d66;--fondo:#e9e7e1;--panel:#f7f6f2;\n  --linea:#d0cdc5;--rojo:#b23f34;--cyan:#1c6b7c;--verde:#2b7734;--oro:#8a7420}\n*{box-sizing:border-box}\nbody{margin:0;background:var(--fondo);color:var(--tinta);padding:0 1.25rem 6rem;\n  font:15px/1.7 ui-monospace,"SF Mono",Menlo,Consolas,monospace}\n.w{max-width:1120px;margin:0 auto}\n.n{max-width:68ch}\nh1,h2,h3,h4{font-weight:400;text-wrap:balance}\na{color:var(--cyan)}\nimg{image-rendering:pixelated;max-width:100%;height:auto;display:block}\nheader.top{display:flex;flex-direction:column;align-items:center;gap:1.5rem;\n  padding:4rem 0 2rem;text-align:center}\nheader.top img{width:min(100%,642px)}\n.claim{max-width:60ch;color:var(--suave);font-size:1.05rem}\n.claim b{color:var(--tinta);font-weight:400}\n.ficha{display:flex;flex-wrap:wrap;justify-content:center;gap:0 1.5rem;width:100%;\n  font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--suave);\n  border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);padding:.85rem 0}\n.ficha b{color:var(--rojo);font-weight:400}\nnav{display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:center;padding:1.25rem 0;\n  font-size:12px;letter-spacing:.08em;text-transform:uppercase}\nnav a{color:var(--suave);text-decoration:none;border-bottom:1px solid transparent}\nnav a:hover,nav a:focus{color:var(--tinta);border-bottom-color:var(--rojo)}\nnav.docs{border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);\n  margin-bottom:1rem}\nsection{margin-top:4.5rem;scroll-margin-top:1rem}\nsection>h2{font-size:1rem;letter-spacing:.1em;text-transform:uppercase;\n  border-left:3px solid var(--rojo);padding-left:.9rem;margin:0 0 1.5rem}\n.cifras{display:grid;gap:1px;background:var(--linea);border:1px solid var(--linea);\n  grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}\n.cifra{background:var(--panel);padding:1.1rem}\n.cifra b{display:block;font-size:1.7rem;color:var(--oro);font-weight:400;\n  font-variant-numeric:tabular-nums;line-height:1.2}\n.cifra span{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--suave)}\n.hall{border-top:1px solid var(--linea);padding-top:1.75rem;margin-top:2.5rem}\n.hall:first-of-type{border-top:0;padding-top:0;margin-top:0}\n.hall h3{margin:0 0 .75rem;font-size:1.15rem;color:var(--rojo)}\n.hall h4{color:var(--oro);margin:1.5rem 0 .5rem;font-size:.95rem}\n.hall p{margin:0 0 1rem}\npre.asm{background:var(--panel);border-left:2px solid var(--verde);margin:1.25rem 0;\n  padding:1rem 1.1rem;overflow-x:auto;font-size:13px;line-height:1.6;color:var(--tinta)}\n.par{display:grid;gap:1.25rem;grid-template-columns:1fr}\n@media(min-width:820px){.par{grid-template-columns:1fr 1fr}}\n.par figure{margin:0}\ntable{border-collapse:collapse;width:100%;margin:1.25rem 0;font-size:13px;display:block;\n  overflow-x:auto}\nth,td{text-align:left;padding:.5rem .75rem;border-bottom:1px solid var(--linea)}\nth{color:var(--suave);font-weight:400;font-size:11px;letter-spacing:.07em;text-transform:uppercase}\ntd.num{font-variant-numeric:tabular-nums;color:var(--oro)}\n.nivel{margin-top:2rem}\n.nivel h3{margin:0 0 .9rem;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase}\n.nivel em{color:var(--cyan);font-style:normal}\n.sep{color:var(--suave);margin:0 .6rem}\n.rejilla{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}\n.rejilla figure{margin:0;background:var(--panel);box-shadow:0 0 0 1px var(--linea)}\n.rejilla figcaption{display:flex;justify-content:space-between;padding:.45rem .65rem;\n  font-size:11px;color:var(--suave);border-top:1px solid var(--linea)}\n.dir{font-variant-numeric:tabular-nums;color:var(--verde)}\nfooter{margin-top:5rem;padding-top:1.5rem;border-top:1px solid var(--linea);\n  color:var(--suave);font-size:12px}\n\n/* Aviso de trabajo en curso: tiene que verse antes que las cifras, porque un\n   100% mal leido hace mas dano que no ponerlo. */\n.aviso{background:#3a2a10;border-left:3px solid var(--oro);margin:1.5rem auto;\n  padding:1rem 1.2rem;max-width:900px;border-radius:4px}\n.aviso p{margin:0;color:var(--tinta);font-size:15px;line-height:1.65}\n.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));\n  gap:1.5rem;margin:1.5rem 0}\n.galeria figure{margin:0}\n.galeria img{width:100%;height:auto;image-rendering:pixelated;\n  border:1px solid var(--linea);border-radius:3px}\n.galeria figcaption{color:var(--suave);font-size:13px;margin-top:.5rem}\naudio{display:block;width:100%;max-width:640px;margin:.75rem 0 1.5rem}\n'
+
+EDITOR = 'Konami'
+
+# La portada: las cifras y el pie tal como estaban
+for _i, _c in {'es': ([('100 %', 'del binario explicado'), ('2.414', 'rutinas con nombre'), ('40,1 %', 'del listado comentado'), ('37.983', 'bytes de código'), ('93.089', 'bytes de datos'), ('0', 'bytes sin identificar')], 'El cartucho en cifras', 'Esto es trabajo de documentación y preservación: el código y los gráficos siguen siendo de sus autores y de Konami, y la imagen del cartucho no se distribuye.'), 'en': ([('100%', 'of the binary explained'), ('2,414', 'named routines'), ('40.1%', 'of the listing commented'), ('37,983', 'bytes of code'), ('93,089', 'bytes of data'), ('0', 'bytes unidentified')], 'The cartridge in numbers', 'This is documentation and preservation work: the code and artwork still belong to their authors and to Konami, and the cartridge image is not distributed.')}.items():
+    PORTADA[_i]["cifras"] = _c[0]
+    PORTADA[_i]["h_num"] = _c[1]
+    PORTADA[_i]["pie_leg"] = _c[2]
+
+PAGINAS = [
+    [('THE-GAME.html', 'EL-JUEGO.html', 'The game', 'El juego',
+      'what the game is and how it plays',
+      'qu&eacute; es el juego y c&oacute;mo se juega'),
+     ('THE-TEXTS.html', 'LOS-TEXTOS.html', 'The texts', 'Los textos',
+      'king Kong 2: Yomigaeru Densetsu only came out in Japanese',
+      'king Kong 2: Yomigaeru Densetsu sali&#243; solo en japon&#233;s'),
+     ('THE-PICTURES.html', 'LAS-IMAGENES.html', 'What the cartridge draws', 'Lo que el cartucho dibuja',
+      'every picture drawn from the ROM, with its caption',
+      'todas las im&aacute;genes dibujadas desde la ROM, con su pie'),
+     ('THE-MUSIC.html', 'LA-MUSICA.html', 'The music', 'La m&#250;sica',
+      'the tunes, from its own sound engine',
+      'las m&uacute;sicas, de su propio motor de sonido')],
+    [('CURIOSITIES.html', 'CURIOSIDADES.html', 'Curiosities', 'Curiosidades',
+      'what turned up when taking it apart, and what is still open',
+      'lo que apareci&oacute; al desmontarlo y lo que queda abierto')],
+    [('UNDER-THE-HOOD.html', 'POR-DENTRO.html', 'Under the hood', 'Por dentro',
+      'getting started, the cartridge, the code and the emulator',
+      'empezar, el cartucho, el c&oacute;digo y el emulador'),
+     ('THE-PATCH.html', 'EL-PARCHE.html', 'The patch', 'El parche',
+      'a one-byte fix for the King Kong 2 translation by Imanok, Manuel Pazos and Ramones (KING KONG 2 ULTIMATE TRANSLATION,',
+      'un arreglo de un byte para la traducci&#243;n de King Kong 2 de Imanok, Manuel Pazos y Ramones (KING KONG 2 ULTIMATE')],
+]
+
+VIEJAS = {
+    'FINDINGS.html': 'CURIOSITIES.html',
+    'HALLAZGOS.html': 'CURIOSIDADES.html',
+    'GETTING-STARTED.html': 'UNDER-THE-HOOD.html',
+    'EMPEZAR.html': 'POR-DENTRO.html',
+    'IN-THE-EMULATOR.html': 'UNDER-THE-HOOD.html',
+    'EN-EL-EMULADOR.html': 'POR-DENTRO.html',
+    'OPEN-QUESTIONS.html': 'CURIOSITIES.html',
+    'PREGUNTAS-ABIERTAS.html': 'CURIOSIDADES.html',
+    'THE-CARTRIDGE.html': 'UNDER-THE-HOOD.html',
+    'EL-CARTUCHO.html': 'POR-DENTRO.html',
+    'THE-CODE.html': 'UNDER-THE-HOOD.html',
+    'EL-CODIGO.html': 'POR-DENTRO.html',
+}

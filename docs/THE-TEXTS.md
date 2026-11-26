@@ -261,7 +261,7 @@ The patches reassemble the whole game, so their texts sit at other addresses (gi
 
 | Line | Japanese | English (Imanok) | Spanish (Imanok) |
 |---|---|---|---|
-
+|  |  |  |  |
 
 ### Conversation 0x22 · screens 0x25, 0x26
 
@@ -500,7 +500,7 @@ The nine texts loaded by the scenes of the three endings (`p06:A8DF`-`p06:AAAD`)
 | `p06:AF03` | `p06:AAAD` | おっと!これはびっくり!あかちゃんKONGだ! / やったねKONG!やったねLADY!おめでとう!! | OH!WHAT A SURPRISE!IT'S / BABY KONG!YOU MADE IT! / CONGRATULATIONS! | ¡OH!¡HAN TENIDO UN HIJO! / ¡LO HAN CONSEGUIDO! / ¡ENHORABUENA! |
 | `p06:AF39` | `p06:A711` | THE·END | THE END | FIN |
 
-In both patches the fourth text comes out cut short: after its 0xFF comes the rest, "BUT THE ADVENTURE HAS BEEN / WORTHY.THANKS MITCHEL." in English and "KONG,PERO LA AVENTURA / HA MERECIDO LA PENA." in Spanish, and nothing reads it. The routine that writes (`p06:AADD`) stops at the 0xFF, and the steps of the scene are those of the original, with only the text addresses changed. Seen in openMSX with both patches (`tools/lanza_final.sh`): the text stays on its first line and a few seconds later THE END comes up, with the text pointer never going past the 0xFF. It is one byte, and [the patch](THE-PATCH.md) here fixes it.
+In both patches the fourth text comes out cut short: after its 0xFF comes the rest, "BUT THE ADVENTURE HAS BEEN / WORTHY.THANKS MITCHEL." in English and "KONG,PERO LA AVENTURA / HA MERECIDO LA PENA." in Spanish, and nothing reads it. The routine that writes (`p06:AADD`) stops at the 0xFF, and the steps of the scene are those of the original, with only the text addresses changed. Seen in openMSX with both patches (`tools/lanza_final.sh`): the text stays on its first line and a few seconds later THE END comes up, with the text pointer never going past the 0xFF. It is one byte, and [the patch](THE-PATCH.html) here fixes it.
 
 ## The enemies
 

@@ -38,7 +38,7 @@ sha256  9c42a0b4d4219176e0e894c434deb0b479cde3ce9edbd9e99395a8baae6c01d6
 make
 ```
 
-The details are in [Getting started](docs/GETTING-STARTED.md).
+The details are in [Getting started](docs/UNDER-THE-HOOD.md).
 
 ## Notice
 

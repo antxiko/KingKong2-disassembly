@@ -38,7 +38,7 @@ sha256  9c42a0b4d4219176e0e894c434deb0b479cde3ce9edbd9e99395a8baae6c01d6
 make
 ```
 
-Los detalles, en [Empezar](docs/es/EMPEZAR.md).
+Los detalles, en [Empezar](docs/es/POR-DENTRO.md).
 
 ## Aviso
 

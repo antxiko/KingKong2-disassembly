@@ -47,4 +47,4 @@ An IPS does not check what it is applied to. `tools/arreglo_final.py` first chec
 
 - In openMSX, ending 0 on the Japanese cartridge and on both patches, with and without the fix: without it, the text pointer stays on the 0xFF; with it, it reaches the end of the third line.
 - In the conversations of both patches there is no other text cut short like this: every line is followed by another line or by a pointer list.
-- Every text in the game, with the patches' translation, in [The texts](THE-TEXTS.md).
+- Every text in the game, with the patches' translation, in [The texts](THE-TEXTS.html).
